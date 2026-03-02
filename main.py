@@ -9,3 +9,7 @@ app = FastAPI(
 @app.get("/")
 def hello_python():
     return {"message": "Hello, World!"}
+
+@app.get("/welcome")
+def welcome():
+    return {"message": "Welcome to FastAPI!"}
